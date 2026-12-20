@@ -1,0 +1,269 @@
+/* Tema de paneles claros sobre base oscura. Capa adicional sobre index.html.
+   Mantiene la paleta de marca; no altera fuentes, estructura ni imagenes. */
+/* HORMIGASAIS - OPCION 1: CARBONO INSTITUCIONAL */
+/* Sin filtros ni inversion de colores. */
+
+:root {
+  --pn-tinta: #0a0a0a;
+  --pn-texto: #303846;
+  --pn-amarillo: #f5c518;
+  --pn-azul: #1264e8;
+}
+
+/* Navegacion */
+nav button {
+  border-radius: 999px;
+  border: 1px solid transparent;
+  margin: .55rem .2rem;
+  padding: .55rem 1rem;
+  color: #c9c9c9;
+  transition: .2s ease;
+}
+
+nav button:hover {
+  color: #fff;
+  border-color: #555;
+}
+
+nav button.active {
+  background: var(--pn-amarillo);
+  color: var(--pn-tinta);
+  border-color: var(--pn-amarillo);
+  font-weight: 700;
+}
+
+/* Portada */
+.hero {
+  background: #fff;
+  color: var(--pn-tinta);
+  border: 2px solid var(--pn-amarillo);
+  border-radius: 24px;
+  padding: 2.2rem 1.2rem 2.6rem;
+  margin: 0 0 1rem;
+  box-shadow:
+    0 0 0 5px rgba(245,197,24,.08),
+    0 14px 35px rgba(0,0,0,.35);
+}
+
+.hero .hero-tag {
+  background: #0a0a0a;
+  border-color: #0a0a0a;
+  color: var(--pn-amarillo);
+}
+
+.hero h1 {
+  color: var(--pn-tinta);
+  line-height: 1.22;
+}
+
+.hero h1 em {
+  background: var(--pn-amarillo);
+  color: #0a0a0a;
+  padding: .02em .22em;
+  border-radius: .2em;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+.hero p {
+  color: var(--pn-texto);
+}
+
+/* Acciones */
+.hero .btn-primary {
+  border: 2px solid #0a0a0a;
+}
+
+.hero .btn-primary:hover {
+  background: #0a0a0a;
+  color: var(--pn-amarillo);
+}
+
+.hero .btn-outline {
+  background: #0a0a0a;
+  color: #fff;
+  border: 2px solid #0a0a0a;
+}
+
+.hero .btn-outline:hover {
+  background: #fff;
+  color: #0a0a0a;
+}
+
+/* Estadisticas */
+.stats {
+  background: var(--pn-amarillo);
+  border: 2px solid var(--pn-amarillo);
+  border-radius: 18px;
+}
+
+.stat {
+  background: #fff;
+}
+
+.stat-val {
+  color: #0a0a0a;
+}
+
+.stat-val::after {
+  content: '';
+  display: block;
+  width: 36px;
+  height: 4px;
+  background: var(--pn-amarillo);
+  margin: .45rem auto 0;
+  border-radius: 2px;
+}
+
+.stat-label {
+  color: #3d424d;
+}
+
+/* Pie */
+footer {
+  background: #0e0e0e;
+  border-top: 1px solid #2a2a2a;
+  color: #d0d0d0;
+}
+
+footer :where(p, div, small, li, button) {
+  color: #d0d0d0;
+}
+
+footer span,
+footer a {
+  color: var(--pn-amarillo);
+}
+
+footer a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Adaptacion movil */
+@media (max-width: 700px) {
+  main {
+    padding: 2rem 1rem;
+  }
+
+  .hero {
+    padding: 1.8rem 1rem 2.2rem;
+  }
+}
+
+:where(button, a):focus-visible {
+  outline: 3px solid var(--pn-azul);
+  outline-offset: 3px;
+}
+
+/* PIE: LLAMADA A SEGUIMIENTO
+   Los estilos en línea del HTML exigen !important en color, margen y tamaño. */
+
+/* Legal: píldora con borde, legible */
+footer > a[href*="legal.html"] {
+  display: inline-block;
+  color: #d0d0d0 !important;
+  border: 1px solid #555;
+  border-radius: 999px;
+  padding: .25rem .8rem;
+  transition: all .2s ease;
+}
+
+footer > a[href*="legal.html"]:hover {
+  color: #f5c518 !important;
+  border-color: #f5c518;
+}
+
+/* Legal dentro de la barra de navegación */
+nav a[href*="legal.html"] {
+  color: #c9c9c9 !important;
+  border-color: #555 !important;
+}
+
+/* Etiqueta: recuadro amarillo, letras en negrita */
+footer #enlaces {
+  padding: 1.2rem 0 .4rem !important;
+}
+
+footer #enlaces p {
+  display: table;
+  margin: 0 auto 1rem !important;
+  background: #f5c518;
+  color: #0a0a0a !important;
+  font-weight: 700;
+  font-size: .78rem !important;
+  letter-spacing: .04em;
+  padding: .4rem 1rem;
+  border-radius: 8px;
+}
+
+/* Enlaces: misma configuración que la píldora "Nodo A16 · Online" */
+footer #enlaces a {
+  display: inline-flex;
+  align-items: center;
+  margin: .3rem .35rem !important;
+  padding: .45rem 1.1rem;
+  background: rgba(0,255,159,.08);
+  border: 1px solid rgba(0,255,159,.25);
+  border-radius: 999px;
+  color: #00ff9f !important;
+  font-size: .78rem !important;
+  text-decoration: none !important;
+  transition: all .2s ease;
+}
+
+footer #enlaces a:hover {
+  background: #f5c518;
+  border-color: #f5c518;
+  color: #0a0a0a !important;
+}
+
+/* PROFUNDIDAD Y COMPACTACION. Colores originales, sin tocar imágenes. */
+
+/* Encabezado: línea inferior tenue */
+header {
+  background: #0b0b0b;
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+
+/* Logo: marco discreto (solo CSS, el archivo no cambia) */
+.logo img {
+  border: 1px solid rgba(245,197,24,.35);
+  border-radius: 14px;
+  box-shadow: 0 0 24px rgba(245,197,24,.08);
+}
+
+/* Estado online: brillo suave */
+.status-pill {
+  box-shadow: 0 0 18px rgba(0,255,159,.10), inset 0 0 12px rgba(0,255,159,.05);
+}
+
+/* Bloque principal: halo amarillo difuso */
+.hero {
+  box-shadow:
+    0 0 0 5px rgba(245,197,24,.08),
+    0 0 70px rgba(245,197,24,.13),
+    0 14px 35px rgba(0,0,0,.35);
+}
+
+/* Pie: que "A16-SanMiguel-SV" y "LBH v2.0" no se partan */
+footer span {
+  white-space: nowrap;
+}
+
+/* Pie: "Legal" centrada en su propia línea, sobre el texto */
+footer > a[href*="legal.html"] {
+  display: table !important;
+  margin: 0 auto 1rem !important;
+}
+footer {
+  line-height: 1.8;
+}
+
+/* Estadísticas en móvil: tres columnas compactas */
+@media (max-width: 700px) {
+  .stats { grid-template-columns: repeat(3, 1fr); }
+  .stat { padding: 1rem .4rem; }
+  .stat-val { font-size: 1.35rem; }
+  .stat-label { font-size: .6rem; letter-spacing: .03em; line-height: 1.35; }
+}

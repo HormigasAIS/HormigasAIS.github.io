@@ -1,7 +1,8 @@
-const CACHE_NAME = 'hormigasais-lbh-v3';
+const CACHE_NAME = 'hormigasais-lbh-v4';
 const ASSETS = [
   '/',
   '/index.html',
+  '/css/tema-paneles.css?v=20261220',
   '/manifest.json',
   '/js/icon-192.png',
   '/js/icon-512.png',
